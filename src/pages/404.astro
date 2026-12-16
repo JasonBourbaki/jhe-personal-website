@@ -1,0 +1,17 @@
+---
+import PageLayout from "@/layouts/Base.astro";
+
+const meta = {
+	description: "The page you were looking for could not be found.",
+	title: "Page not found",
+};
+---
+
+<PageLayout meta={meta}>
+	<h1 class="title mb-6">404 &mdash; Page not found</h1>
+	<p class="mb-8">
+		This page doesn&rsquo;t exist. Try <a class="cactus-link text-accent" href="/writings/"
+			>Writings and Projects</a
+		>, or head <a class="cactus-link text-accent" href="/">home</a>.
+	</p>
+</PageLayout>

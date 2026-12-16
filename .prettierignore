@@ -1,0 +1,11 @@
+*.min.js
+node_modules
+
+# cache-dirs
+**/.cache
+
+pnpm-lock.yaml
+dist
+
+# biome and prettier disagree on the long mask: declaration — biome owns this file
+src/styles/components/github-card.css

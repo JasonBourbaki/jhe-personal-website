@@ -1,0 +1,26 @@
+{
+	"name": "Jiaxin He",
+	"icons": [
+		{
+			"src": "icons/apple-touch-icon.png",
+			"sizes": "180x180",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-192.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-512.png",
+			"sizes": "512x512",
+			"type": "image/png"
+		}
+	],
+	"description": "Jiaxin (Jason) He — economic researcher at the Economic Innovation Group working on industrial policy, international trade, high-skilled immigration, and the labor market impact of AI.",
+	"lang": "en-US",
+	"start_url": "/",
+	"theme_color": "#2563eb",
+	"background_color": "#0e1016",
+	"display": "standalone"
+}

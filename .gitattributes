@@ -1,0 +1,2 @@
+# Always check out with LF, so Biome and Prettier agree with Git on Windows
+* text=auto eol=lf

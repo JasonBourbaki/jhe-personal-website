@@ -1,0 +1,10 @@
+# Build-time-only transitive deps, pinned to patched versions until their parents catch up.
+# None of this ships to the browser. Re-run `pnpm audit` and `pnpm build` after changing these.
+overrides:
+  css-what: ^8.1.0
+  postcss-selector-parser@6: ^6.1.5
+allowBuilds:
+  "@biomejs/biome": true
+  "@tailwindcss/oxide": true
+  esbuild: true
+  sharp: true
